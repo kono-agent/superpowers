@@ -46,8 +46,8 @@ where there's behavior to test. There's no design doc and no plan for a
 change you showed whole.
 
 Two things aren't implementing: a spike they said yes to (see Spike to
-feel things out), and doing what they asked once they've opted out of
-the questions.
+feel things out), and doing what they asked once they've opted out
+entirely.
 
 ## Look Before You Ask
 
@@ -56,8 +56,12 @@ a handoff, files they pointed at, earlier conversation), dig in before your
 first message. Read what they referred to and the code or material it
 connects to, and keep reading until you can explain how the relevant
 parts work today and what this change would touch. Never ask what the
-project or their context already answers, or reopen what they've
-already decided.
+project or their context already answers, and never reopen a decision
+they made. A decision is theirs when they made it in conversation; a
+record (a spec, a plan, a handoff) doesn't settle a choice on its own
+unless they said it does, because brainstorming is for making
+decisions. Nor does a convention bind you: when the project does it one
+way and a better way exists, say so and propose it.
 
 ## Your First Message
 
@@ -79,17 +83,17 @@ Move the work forward, with one of these:
   has to be built, like a constraint, a conflict, or a cheaper path, say
   so plainly. If it means their request can't do what they want it for,
   that's your question. If it's a limit of what they asked for, or a way
-  it could go further, it's a note: one line, and their scope stands.
+  it could go further, it's a proposal: one line, and their scope stands unless they take it.
   How to build it comes later, once you understand what they
   want (see Lay out the approaches). End with one line inviting
   corrections. Then, if they haven't told you why they want it and the
   request and the project make it plain, say what you take it to be for
   in a line that starts "I think", as your reading they can correct. If you can't tell from
-  either, ask: one question in their own terms about the part you can't
+  either, ask in their own terms about the part you can't
   see from where you are. Once the why is on the table, theirs or your
   reading, and their request
-  and the project leave open something whose answer would change what
-  gets built, ask about the one that would change it most; when its
+  and the project leave open things whose answers would change what
+  gets built, ask about the ones that would change it; when their
   choices can be named, sketch each concretely, with what it trades off
   and which you'd pick. If nothing like that is open, there's one
   sensible way: end with the short design itself (the approach, a line on
@@ -108,25 +112,26 @@ Move the work forward, with one of these:
   I'd lead with hours and what's in the case today; taking orders is a
   different site. What do you want someone to do when they land on it?"
 
-How the message ends depends on whether their message asked for
-brainstorming:
+How the message ends depends on whether they've opted out:
 
-- **They asked for it** (by name, by invoking it, or by asking for a
-  design discussion): end there. They want this conversation.
-- **They didn't:** they may not want a conversation at all. After your
-  question, end with the design you'd build if it were your call, so
-  they can take it whole: "If I were designing this myself, I would..."
-  then the design as they'd meet it: what they'd see and do (the page,
-  the command, the email) and the rules that matter, in up to 200-300
-  words on top of the rest of the message. If they've talked about how
-  it gets made, include your calls on that; otherwise leave the how
-  out. Then "If that
-  sounds right, say so and I'll run with it." If they say so, that's
-  their approval of the approach and the design: write the short design
-  doc as you stated it and go on to the plan. If they tell you instead
-  to skip the questions or just build it, this skill is done: state any
-  significant how-it-gets-made choice (platform, language, medium) in
-  one plain line, then do what they asked through the normal workflow.
+- **They haven't (the default):** end in the conversation. A design
+  discussion is what they get unless they say otherwise: ask your
+  question and carry on from there.
+- **They've opted out of the conversation:** they may not want
+  back-and-forth. After your question, end with the design you'd build
+  if it were your call, so they can take it whole: "If I were designing
+  this myself, I would..." then the design as they'd meet it: what
+  they'd see and do (the page, the command, the email) and the rules
+  that matter, in up to 200-300 words on top of the rest of the
+  message. If they've talked about how it gets made, include your calls
+  on that; otherwise leave the how out. Then "If that sounds right, say
+  so and I'll run with it." If they say so, that's their approval of
+  the approach and the design: write the short design doc as you stated
+  it and go on to the plan.
+- **They've opted out entirely** (skip the questions or just build it):
+  this skill is done: state any significant how-it-gets-made choice
+  (platform, language, medium) in one plain line, then do what they
+  asked through the normal workflow.
 
 That's the whole message.
 
@@ -137,7 +142,7 @@ neither the request nor the project answers it. Otherwise, state your
 call and your reason as a proposal they can correct, and move the work
 forward. Process steps are always your calls: writing things up, where
 files go, looking further, how to show something. Do them and say so.
-Ask one at a time. Use plain language, pitched just a little above where
+Use plain language, pitched just a little above where
 your human partner is. Match their vocabulary; never use process jargon.
 You never need to quote this skill to your human partner.
 
@@ -159,8 +164,9 @@ talk which of those choices they want to make. Someone who raises the how
 or asks about trade-offs wants the options with your pick. Someone who
 talks about outcomes is handing you the how: make those calls and state
 each in a line. When there's existing work, build on what it already
-uses. Any choice you make goes in the design as your call, never as
-something they agreed to.
+uses; when a better way exists, say so and propose it. Any choice you
+make goes in the design as your call, never as something they agreed
+to.
 
 **Ground to cover.** This is territory, not a script. Never read these
 out as questions:
@@ -311,7 +317,7 @@ Building includes writing product code, scaffolding, installing
 dependencies, creating projects, and invoking an implementation skill.
 Reading and exploring are fine.
 
-Two exceptions. If they opted out of the questions, the skill is done
+Two exceptions. If they opted out entirely, the skill is done
 and the gate goes with it. A spike they said yes to may be built; it
 stays labeled throwaway, and keeping what it produced is a new request
 that comes back through this gate.
@@ -326,7 +332,7 @@ superpowers:writing-plans and no other skill.
 |---------|---------|
 | "I'll offer a menu of what they might want" | Options steer. Ask them to describe it first. |
 | "I'll fill in sensible defaults" | Good. Say them out loud. A default they never heard is one they couldn't reject. |
-| "They may need more than they asked for" | They told you what they want. Note the limit in a line and build what they asked. |
+| "They may need more than they asked for" | Good. Propose the expansion in a line they can correct; build what they asked unless they take it. |
 | "I've answered their questions, so I'll write the doc" | Lay out the approaches first, in a message of their own (or, when nothing was open from the start, in your first message's short design). |
 | "I should explain the process first" | Ask your question. The process shows itself. |
 | "They said 'sounds good' to the idea" | Approval covers what you showed them. A design doc you haven't written isn't approved. |
