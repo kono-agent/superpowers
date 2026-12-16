@@ -225,7 +225,9 @@ they want or whether something works. Offer one when it would help.
 When they just want to spike, get out of the way. Spikes get no tests
 or minimal ones, aren't bulletproof, and skip the plan, implementation,
 and review process. Bring what the spike taught you back into the
-conversation.
+conversation. When the choice turns on feel and nothing in the project
+is precedent, spike the top two or three options as competing
+throwaways and compare them side by side before committing to one.
 
 ## Play It Back
 

@@ -198,6 +198,8 @@ After green only:
 - Remove duplication
 - Improve names
 - Extract helpers
+- Consolidate duplicated decisions behind one source of truth and pass
+  the result as a simple flag.
 
 Keep tests green. Don't add behavior.
 

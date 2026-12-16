@@ -44,6 +44,10 @@ on redesign and sleeps through bugs. Test the behavior that depends on
 the decision: not `expect(MAX_RETRIES).toBe(5)` but "a failing call is
 retried 5 times and the 6th attempt never happens."
 
+**Assert the contract, not the text.** Callers branch on error types,
+not messages: assert the type they branch on. Pair "this never happens"
+with a case where it does happen.
+
 **Behavior, not text.** Asserting that a script, skill, or config
 contains an exact line proves only that the source is the source. Run
 scripts against controlled inputs and assert outputs, side effects, or
@@ -168,6 +172,12 @@ should fail for each realistic mutation:
 A mutation nothing catches marks the behavior as unprotected — or the
 test as tautological.
 
+The check runs in both directions. Mutate the production code: at least
+one test must fail. Then change the internals while keeping every
+observable result — return values, errors, state, effects — and every
+test must still pass. A test that fails on the second edit is pinned to
+the implementation; rewrite it to assert the observable behavior.
+
 ## Quick Reference
 
 | When you... | Do |
@@ -182,6 +192,8 @@ test as tautological.
 | Need cleanup only tests use | Put it in test utilities |
 | Watch mock setup balloon | Switch to an integration test with real components |
 | Finish a test file | Run the mutation check |
+| Judge a test | Break the behavior, must fail; change internals, must pass |
+| Assert an error | The type callers branch on, not the message |
 
 ## Warning Signs
 

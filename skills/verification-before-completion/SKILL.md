@@ -97,6 +97,10 @@ Skip any step = lying, not verifying
 ❌ "Tests pass, phase complete"
 ```
 
+**Repeatable checks:**
+✅ Script the comparison, rerun it, keep the output where your human partner can see it
+❌ A one-time look you cannot rerun
+
 **Agent delegation:**
 ```
 ✅ Agent reports success → Check VCS diff → Verify changes → Report actual state

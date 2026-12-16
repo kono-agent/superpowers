@@ -27,6 +27,11 @@ Before defining tasks, map out which files will be created or modified and what 
 - Design units with clear boundaries and well-defined interfaces. Each file should have one clear responsibility.
 - You reason best about code you can hold in context at once, and your edits are more reliable when files are focused. Prefer smaller, focused files over large ones that do too much.
 - Files that change together should live together. Split by responsibility, not by technical layer.
+- Lock core types and data shapes before task order. Whatever every
+  later task builds on — shared types, test harness, CI — is its own
+  task and comes first; features sequence after it.
+- When a task reshapes existing code, sequence the removal of dead code
+  and redundant guards before the construction step.
 
 This structure informs the task decomposition. Each task should produce self-contained changes that make sense independently.
 
