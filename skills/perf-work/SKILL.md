@@ -145,7 +145,7 @@ untested changes, and never claim a win from code inspection
    iterations" is this shape). Use the user's numbers when given,
    otherwise agree them.
 2. Build the measurement harness, prove its sensitivity, then freeze it
-   (design-principles: Build the Lever). Run contrasting realistic
+   ([design-principles: Build the Lever](../design-principles/SKILL.md#build-the-lever)). Run contrasting realistic
    workloads and confirm the target case reproduces the symptom while
    easier cases separate as expected. If the harness cannot distinguish
    them, revise the workload or metric. Vet the harness with [Vet a
