@@ -32,6 +32,10 @@ Before defining tasks, map out which files will be created or modified and what 
   task and comes first; features sequence after it.
 - When a task reshapes existing code, sequence the removal of dead code
   and redundant guards before the construction step.
+- When a task introduces a new internal API while old callers exist,
+  migrate the callers and delete the old API in the same wave: no
+  compatibility layers, no shims. Update tests to the new contract and
+  delete tests that only protect the pre-refactor implementation.
 
 This structure informs the task decomposition. Each task should produce self-contained changes that make sense independently.
 
