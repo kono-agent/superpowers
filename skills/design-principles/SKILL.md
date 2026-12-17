@@ -1,6 +1,6 @@
 ---
 name: design-principles
-description: Use when designing or implementing work. Engineering principles: experience-first targets, first-principles redesign, domain modeling, reader load, boundary discipline, type discipline, idempotent operations, and levers over hand work.
+description: "Use when designing or implementing work. Engineering principles: experience-first targets, first-principles redesign, domain modeling, reader load, boundary discipline, type discipline, idempotent operations, and levers over hand work."
 ---
 
 # Design Principles
