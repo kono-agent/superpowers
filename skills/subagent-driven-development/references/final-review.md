@@ -20,7 +20,8 @@ printed path in the final review dispatch, so the final reviewer reads
 one file instead of re-deriving the branch diff with git commands. Dispatch
 on the most capable available model (see SKILL.md's Model Selection), using
 superpowers:requesting-code-review's
-[code-reviewer.md](../../requesting-code-review/code-reviewer.md).
+[code-reviewer.md](../../requesting-code-review/code-reviewer.md). Point it
+at the ledger's parked lines so it sees both sides of each ruling.
 
 If the final whole-branch review returns findings, dispatch ONE fix subagent
 with the complete findings list — not one fixer per finding.
@@ -37,15 +38,19 @@ plan (top of SKILL.md) stop you here. There is no second fix wave —
 residual load-bearing findings surface to your human partner when
 finishing-a-development-branch presents the options.
 
-Then the minor wave: dispatch ONE fix subagent with every `minor (deferred)`
-ledger line — not one fixer per minor — and run exactly one scoped re-review
-of that wave the same way. Append `Minor wave: <N> fixed, <M> ruled —
-commits <a>..<b>` to the ledger. A minor the wave finds unreal gets a ruling
-line, `Minor wave: Ruling: <minor> — <why it stands> — <cost if wrong>`,
-which reaches your human partner like every other ruling. Folding the minors
-into the final review's fix wave to save a round is not the design: that
-wave's scoped re-review verdicts its own findings, and folding minors in
-blurs what that re-review answers.
+Then the minor wave — skipped when the ledger holds no `minor (deferred)`
+lines: dispatch ONE fix subagent with every one of them, not one fixer per
+minor, and run exactly one scoped re-review of that wave the same way.
+Append `Minor wave: <N> fixed, <M> ruled — commits <a>..<b>` to the ledger.
+A minor the wave finds unreal gets a ruling line, `Minor wave: Ruling:
+<minor> — <why it stands> — <cost if wrong>`, which reaches your human
+partner like every other ruling. A minor the re-review leaves NOT ADDRESSED
+is parked with a ruling that says it is real and deferred, like the
+breaker's; new Critical/Important breakage in the wave diff joins the open
+findings as in the fix loop. Folding the minors into the final review's fix
+wave to save a round is not the design: that wave's scoped re-review
+verdicts its own findings, and folding minors in blurs what that re-review
+answers.
 
 ### Finish
 
