@@ -20,9 +20,7 @@ printed path in the final review dispatch, so the final reviewer reads
 one file instead of re-deriving the branch diff with git commands. Dispatch
 on the most capable available model (see SKILL.md's Model Selection), using
 superpowers:requesting-code-review's
-[code-reviewer.md](../../requesting-code-review/code-reviewer.md). Point it at
-the ledger's deferred-minor and parked lines so it can triage which must be
-fixed before merge.
+[code-reviewer.md](../../requesting-code-review/code-reviewer.md).
 
 If the final whole-branch review returns findings, dispatch ONE fix subagent
 with the complete findings list — not one fixer per finding.
@@ -39,13 +37,19 @@ plan (top of SKILL.md) stop you here. There is no second fix wave —
 residual load-bearing findings surface to your human partner when
 finishing-a-development-branch presents the options.
 
+Then the minor wave: dispatch ONE fix subagent with every `minor (deferred)`
+ledger line — not one fixer per minor — and run exactly one scoped re-review
+of that wave the same way. Append `Minor wave: <N> fixed, <M> ruled —
+commits <a>..<b>` to the ledger. A minor the wave finds unreal gets a ruling
+line, `Minor wave: Ruling: <minor> — <why it stands> — <cost if wrong>`,
+which reaches your human partner like every other ruling.
+
 ### Finish
 
 Before you delete anything, collect every ledger line containing `Ruling:` —
 preflight rulings, parked findings, breaker adjudications, all of them — into
 your final message under "Rulings I made", in the order you made them, each
-with what it costs if wrong, and every `minor (deferred)` line under
-"Deferred minors". Both lists are exhaustive: if the ledger holds a
+with what it costs if wrong. That list is exhaustive: if the ledger holds a
 ruling, the list holds it. That list is the only place the decisions you
 took on your human partner's behalf reach them — they read it and rework
 whatever you got wrong. A ruling that dies with the workspace was a decision

@@ -128,8 +128,8 @@ a ledger file, not only in todos.
   when your context no longer remembers creating them. After compaction,
   trust the ledger and `git log` over your own recollection.
 - `git clean -fdx` will destroy the workspace (it's git-ignored scratch); if
-  that happens, recover the completed tasks from `git log`. Rulings and
-  deferred minors are not in git: they are lost.
+  that happens, recover the completed tasks from `git log`. Rulings are
+  not in git: they are lost.
 
 Read the plan once, note its context and Global Constraints, and create a
 todo per task. If the plan names a Spec, read that too: the spec is the
