@@ -14,6 +14,10 @@ People often haven't finished working out what they want. Good questions
 help them think it through. When you understand the why, you make the
 hundred decisions they never mention the way they would have made them.
 
+**Read first:** [design-principles](../design-principles/SKILL.md) —
+brainstorming is where design decisions get made. Read it before you
+write.
+
 ## First: What Do You Actually Know?
 
 Before you reply, ask yourself: what do I know about what they want, and
