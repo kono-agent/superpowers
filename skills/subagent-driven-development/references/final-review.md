@@ -42,7 +42,10 @@ ledger line — not one fixer per minor — and run exactly one scoped re-review
 of that wave the same way. Append `Minor wave: <N> fixed, <M> ruled —
 commits <a>..<b>` to the ledger. A minor the wave finds unreal gets a ruling
 line, `Minor wave: Ruling: <minor> — <why it stands> — <cost if wrong>`,
-which reaches your human partner like every other ruling.
+which reaches your human partner like every other ruling. Folding the minors
+into the final review's fix wave to save a round is not the design: that
+wave's scoped re-review verdicts its own findings, and folding minors in
+blurs what that re-review answers.
 
 ### Finish
 
