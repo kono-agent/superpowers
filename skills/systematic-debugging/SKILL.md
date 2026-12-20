@@ -11,6 +11,10 @@ description: Use when encountering any bug, test failure, or unexpected behavior
 
 **Violating the letter of this process is violating the spirit of debugging.**
 
+**Read first:** [design-principles](../design-principles/SKILL.md) —
+debugging is where a design gets convicted. Read it before you question
+the architecture.
+
 ## The Iron Law
 
 ```
